@@ -1,1 +1,9 @@
+@use "styles/abstracts/variables";
+
 @use "styles/base/reset";
+
+html,
+body {
+  background-color: variables.$layout-background;
+  overscroll-behavior: none;
+}
