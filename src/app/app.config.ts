@@ -11,6 +11,9 @@ import { provideHttpClient } from "@angular/common/http";
 import en from "@angular/common/locales/en";
 import { provideAnimationsAsync } from "@angular/platform-browser/animations/async";
 import { en_US, provideNzI18n } from "ng-zorro-antd/i18n";
+import { provideNzIcons } from "ng-zorro-antd/icon";
+
+import { ClockCircleOutline } from "@ant-design/icons-angular/icons";
 
 import { routes } from "./app.routes";
 
@@ -25,5 +28,6 @@ export const appConfig: ApplicationConfig = {
     importProvidersFrom(FormsModule),
     provideAnimationsAsync(),
     provideHttpClient(),
+    provideNzIcons([ClockCircleOutline]),
   ],
 };
