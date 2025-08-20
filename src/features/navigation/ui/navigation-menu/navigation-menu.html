@@ -1,0 +1,12 @@
+<ul nz-menu nzTheme="dark" nzMode="inline" [nzInlineCollapsed]="collapsed()">
+  @for (entry of menuItems; track $index) {
+    <li nz-menu-item>
+      <a [routerLink]="entry.link">
+        @if (entry.icon) {
+          <nz-icon [nzType]="entry.icon" nzTheme="outline" />
+        }
+        <span>{{ entry.label }}</span>
+      </a>
+    </li>
+  }
+</ul>

@@ -1,5 +1,7 @@
 <nz-layout>
-  <nz-sider nzCollapsible nzWidth="200px"></nz-sider>
+  <nz-sider nzCollapsible nzWidth="200px" [(nzCollapsed)]="siderCollapsed">
+    <app-navigation-menu [collapsed]="siderCollapsed"></app-navigation-menu>
+  </nz-sider>
 
   <nz-layout>
     <nz-header></nz-header>
