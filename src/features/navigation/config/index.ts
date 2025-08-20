@@ -1,1 +1,1 @@
-export * from "./navigation-entries";
+export * from './navigation-entries';

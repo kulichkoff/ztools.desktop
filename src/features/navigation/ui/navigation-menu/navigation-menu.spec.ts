@@ -1,8 +1,8 @@
-import { ComponentFixture, TestBed } from "@angular/core/testing";
+import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { NavigationMenu } from "./navigation-menu";
+import { NavigationMenu } from './navigation-menu';
 
-describe("NavigationMenu", () => {
+describe('NavigationMenu', () => {
   let component: NavigationMenu;
   let fixture: ComponentFixture<NavigationMenu>;
 
@@ -16,7 +16,7 @@ describe("NavigationMenu", () => {
     fixture.detectChanges();
   });
 
-  it("should create", () => {
+  it('should create', () => {
     expect(component).toBeTruthy();
   });
 });

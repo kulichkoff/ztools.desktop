@@ -1,1 +1,1 @@
-export * from "./navigation-menu.model";
+export * from './navigation-menu.model';

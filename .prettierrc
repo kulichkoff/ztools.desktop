@@ -1,9 +1,16 @@
 {
+  "singleQuote": true,
   "overrides": [
     {
       "files": "*.html",
       "options": {
         "parser": "angular"
+      }
+    },
+    {
+      "files": "*.{scss,sass,less,css}",
+      "options": {
+        "singleQuote": false
       }
     }
   ]
