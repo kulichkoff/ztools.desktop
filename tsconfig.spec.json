@@ -5,8 +5,8 @@
   "compilerOptions": {
     "outDir": "./out-tsc/spec",
     "module": "CommonJS",
-    "composite": true,
     "isolatedModules": false,
+    "esModuleInterop": true,
     "types": ["jest"]
   },
   "include": ["jest.config.ts", "src/**/*.ts"]
