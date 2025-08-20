@@ -13,9 +13,8 @@ import { provideAnimationsAsync } from '@angular/platform-browser/animations/asy
 import { en_US, provideNzI18n } from 'ng-zorro-antd/i18n';
 import { provideNzIcons } from 'ng-zorro-antd/icon';
 
-import { ClockCircleOutline } from '@ant-design/icons-angular/icons';
-
 import { routes } from './app.routes';
+import { NAVIGATION_MENU_ICONS } from '@/features/navigation';
 
 registerLocaleData(en);
 
@@ -28,6 +27,6 @@ export const appConfig: ApplicationConfig = {
     importProvidersFrom(FormsModule),
     provideAnimationsAsync(),
     provideHttpClient(),
-    provideNzIcons([ClockCircleOutline]),
+    provideNzIcons([...NAVIGATION_MENU_ICONS]),
   ],
 };
