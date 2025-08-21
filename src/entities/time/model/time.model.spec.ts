@@ -8,6 +8,14 @@ describe('Time', () => {
     }).toThrow(new NegativeTimeException());
   });
 
+  it('should return same total seconds', () => {
+    const numbers = [5, 99, 1000, 36999790, 3.5555555];
+    numbers.forEach((n) => {
+      const time = new Time(n);
+      expect(time.totalSeconds).toBe(n);
+    });
+  });
+
   it('should display correct "HH:mm:ss" format', () => {
     let time = new Time(5);
     expect(time.into24H()).toBe('00:00:05');

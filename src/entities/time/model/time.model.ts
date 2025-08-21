@@ -15,6 +15,10 @@ export class Time {
     return Math.floor(this.#totalSeconds % 60);
   }
 
+  public get totalSeconds(): number {
+    return this.#totalSeconds;
+  }
+
   constructor(seconds: number) {
     if (seconds < 0) {
       throw new NegativeTimeException();
