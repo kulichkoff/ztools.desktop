@@ -1,4 +1,4 @@
-import { NegativeTimeException } from './errors';
+import { InvalidTimeException } from './errors';
 
 export class Time {
   #totalSeconds: number;
@@ -20,8 +20,8 @@ export class Time {
   }
 
   constructor(seconds: number) {
-    if (seconds < 0) {
-      throw new NegativeTimeException();
+    if (seconds < 0 || seconds > 3600 * 24) {
+      throw new InvalidTimeException();
     }
     this.#totalSeconds = seconds;
   }

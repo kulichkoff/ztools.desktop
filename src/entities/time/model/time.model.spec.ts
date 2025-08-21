@@ -1,15 +1,21 @@
-import { NegativeTimeException } from './errors';
+import { InvalidTimeException } from './errors';
 import { Time } from './time.model';
 
 describe('Time', () => {
   it('should throw an exception for negative seconds', () => {
     expect(() => {
       new Time(-2);
-    }).toThrow(new NegativeTimeException());
+    }).toThrow(new InvalidTimeException());
+  });
+
+  it('should throw an exception for too big time', () => {
+    expect(() => {
+      new Time(3600 * 24 + 1);
+    }).toThrow(new InvalidTimeException());
   });
 
   it('should return same total seconds', () => {
-    const numbers = [5, 99, 1000, 36999790, 3.5555555];
+    const numbers = [5, 99, 1000, 3699, 3.5555555];
     numbers.forEach((n) => {
       const time = new Time(n);
       expect(time.totalSeconds).toBe(n);

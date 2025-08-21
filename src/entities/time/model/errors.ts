@@ -1,5 +1,5 @@
-export class NegativeTimeException extends Error {
+export class InvalidTimeException extends Error {
   constructor() {
-    super('Time must not be negative');
+    super('Invalid time');
   }
 }
