@@ -3,3 +3,9 @@ export class InvalidTimeException extends Error {
     super('Invalid time');
   }
 }
+
+export class InvalidTimeFormatException extends Error {
+  constructor() {
+    super('Invalid time format');
+  }
+}

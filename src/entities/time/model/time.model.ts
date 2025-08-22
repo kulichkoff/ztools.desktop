@@ -1,7 +1,28 @@
-import { InvalidTimeException } from './errors';
+import { InvalidTimeException, InvalidTimeFormatException } from './errors';
 
 export class Time {
   #totalSeconds: number;
+
+  public static from24H(time: string): Time {
+    const segments = time.split(':');
+    if (segments.length !== 3) {
+      throw new InvalidTimeFormatException();
+    }
+    if (!/^\d\d:\d\d:\d\d$/.test(time)) {
+      throw new InvalidTimeFormatException();
+    }
+    const [hrs, min, sec] = segments.map((seg) => +seg);
+    if (hrs === 24 || min >= 60 || sec >= 60) {
+      throw new InvalidTimeException();
+    }
+    return new Time(hrs * 3600 + min * 60 + sec);
+  }
+
+  // eslint-disable-next-line @typescript-eslint/no-unused-vars
+  public static from12H(time: string): Time {
+    // TODO implement
+    throw new Error('Not implemented');
+  }
 
   public get hours(): number {
     return Math.floor(this.#totalSeconds / 3600);
