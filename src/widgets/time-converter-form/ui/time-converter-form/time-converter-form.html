@@ -1,0 +1,28 @@
+<form nz-form [formGroup]="timeForm">
+  <div nz-row [nzGutter]="16">
+    <div nz-col [nzSpan]="8">
+      <nz-form-item>
+        <nz-form-label nzFor="total-seconds">Total seconds</nz-form-label>
+        <nz-form-control>
+          <input id="total-seconds" nz-input formControlName="totalSeconds" />
+        </nz-form-control>
+      </nz-form-item>
+    </div>
+    <div nz-col [nzSpan]="8">
+      <nz-form-item>
+        <nz-form-label nzFor="hour-24">24-hour</nz-form-label>
+        <nz-form-control>
+          <input id="hour-24" nz-input formControlName="format24H" />
+        </nz-form-control>
+      </nz-form-item>
+    </div>
+    <div nz-col [nzSpan]="8">
+      <nz-form-item>
+        <nz-form-label nzFor="hour-12">12-hour</nz-form-label>
+        <nz-form-control>
+          <input id="hour-12" nz-input formControlName="format12H" />
+        </nz-form-control>
+      </nz-form-item>
+    </div>
+  </div>
+</form>
