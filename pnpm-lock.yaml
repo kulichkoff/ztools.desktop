@@ -81,6 +81,9 @@ importers:
       jest:
         specifier: ^30.0.5
         version: 30.0.5(@types/node@24.3.0)(ts-node@10.9.2(@types/node@24.3.0)(typescript@5.8.3))
+      jest-auto-spies:
+        specifier: ^3.0.0
+        version: 3.0.0(jest@30.0.5(@types/node@24.3.0)(ts-node@10.9.2(@types/node@24.3.0)(typescript@5.8.3)))(rxjs@7.8.2)(typescript@5.8.3)
       jest-preset-angular:
         specifier: ^15.0.0
         version: 15.0.0(rhqmovyg4uge2yo75w4ylgvszi)
@@ -785,6 +788,12 @@ packages:
   '@eslint/plugin-kit@0.3.5':
     resolution: {integrity: sha512-Z5kJ+wU3oA7MMIqVR9tyZRtjYPr4OC004Q4Rw7pgOKUOKkJfZ3O24nz3WYfGRpMDNmcOi3TwQOmgm7B7Tpii0w==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+
+  '@hirez_io/auto-spies-core@3.0.0':
+    resolution: {integrity: sha512-au7s7/AqPU5CJhv0slVjmZqEv5Uaf2nj7pYFepp5g3B7EocEeNy7bZ74x5RJldHYtW0R8OptV2mZfwaDOfcNCA==}
+    peerDependencies:
+      rxjs: '>=6.0.0 < 8'
+      typescript: '>=2.8.1'
 
   '@humanfs/core@0.19.1':
     resolution: {integrity: sha512-5DyQ4+1JEUzejeK1JGICcideyfUbGixgS9jNgex5nqkW+cY7WZhxBigmieN5Qnw9ZosSNVC9KQKyb+GUaGyKUA==}
@@ -2799,6 +2808,16 @@ packages:
 
   jackspeak@3.4.3:
     resolution: {integrity: sha512-OGlZQpz2yfahA/Rd1Y8Cd9SIEsqvXkLVoSw/cgwhnhFMDbsQFeZYoJJ7bIZBS9BcamUW96asq/npPWugM+RQBw==}
+
+  javascript-stringify@2.1.0:
+    resolution: {integrity: sha512-JVAfqNPTvNq3sB/VHQJAFxN/sPgKnsKrCwyRt15zwNCdrMMJDdcEOdubuy+DuJYYdm0ox1J4uzEuYKkN+9yhVg==}
+
+  jest-auto-spies@3.0.0:
+    resolution: {integrity: sha512-8CAszt3ngbL0fRZ2uOUPeduVJ7AV2VCnwWDh3f5aysdUlWiLw1tVgn70YapSdskDAW7w0UIYlbjIlYnt79c9Zw==}
+    peerDependencies:
+      jest: '>= 29.0.0 < 30.x'
+      rxjs: '>=6.0.0 < 8'
+      typescript: '>=2.8.1'
 
   jest-changed-files@30.0.5:
     resolution: {integrity: sha512-bGl2Ntdx0eAwXuGpdLdVYVr5YQHnSZlQ0y9HVDu565lCUAe9sj6JOtBbMmBBikGIegne9piDDIOeiLVoqTkz4A==}
@@ -4867,6 +4886,12 @@ snapshots:
     dependencies:
       '@eslint/core': 0.15.2
       levn: 0.4.1
+
+  '@hirez_io/auto-spies-core@3.0.0(rxjs@7.8.2)(typescript@5.8.3)':
+    dependencies:
+      javascript-stringify: 2.1.0
+      rxjs: 7.8.2
+      typescript: 5.8.3
 
   '@humanfs/core@0.19.1': {}
 
@@ -6955,6 +6980,15 @@ snapshots:
       '@isaacs/cliui': 8.0.2
     optionalDependencies:
       '@pkgjs/parseargs': 0.11.0
+
+  javascript-stringify@2.1.0: {}
+
+  jest-auto-spies@3.0.0(jest@30.0.5(@types/node@24.3.0)(ts-node@10.9.2(@types/node@24.3.0)(typescript@5.8.3)))(rxjs@7.8.2)(typescript@5.8.3):
+    dependencies:
+      '@hirez_io/auto-spies-core': 3.0.0(rxjs@7.8.2)(typescript@5.8.3)
+      jest: 30.0.5(@types/node@24.3.0)(ts-node@10.9.2(@types/node@24.3.0)(typescript@5.8.3))
+      rxjs: 7.8.2
+      typescript: 5.8.3
 
   jest-changed-files@30.0.5:
     dependencies:
