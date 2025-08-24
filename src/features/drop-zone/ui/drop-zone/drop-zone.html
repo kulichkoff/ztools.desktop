@@ -1,0 +1,14 @@
+<!-- TODO add keydown directive to handle as click -->
+<div
+  #dropzone
+  role="button"
+  class="dropzone"
+  [class.disabled]="disabled()"
+  [class.files-over]="filesOver()"
+  (click)="onDropZoneClick()"
+  tabindex="0"
+>
+  <div class="dropzone-inner">
+    <p>Click or drag files to this area</p>
+  </div>
+</div>
